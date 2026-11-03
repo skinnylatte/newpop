@@ -17,3 +17,8 @@ This is defined in `.eleventy.js`.
 - `npm run build` - builds the site and minifies CSS
 - `npm run start` - local development server
 
+### Here is a new section
+
+- item 1
+- item 2
+- item 3
