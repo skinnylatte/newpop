@@ -1,12 +1,10 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - singapore
-  - lgbtq
-  - personal
+  - queer
   - blog
-  - queer-life
 date: 2013-08-21T16:32:36Z
 title: The One About Having It All
 ---

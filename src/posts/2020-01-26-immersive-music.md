@@ -4,11 +4,10 @@ date: 2020-01-21T15:28:52-08:00
 draft: false
 description: It's easy to stay in the tech bubble in San Francisco, and never do anything else or meet anybody outside of it. In this series, I will write about the non-tech things I enjoy about this town.
 tags:
-  - sanfrancisco
-  - exploringthecity
+  - san-francisco
   - music
-  - events
   - blog
+  - immigration
 layout: post.njk
 
 ---

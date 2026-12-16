@@ -1,14 +1,11 @@
 ---
 title: Intersections
-tags: 
+tags:
   - california
-  - cookie
-  - monterey
-  - centralcalifornia
-  - centralcoast
-  - photos
-  - running 
-  - sea
+  - pets
+  - photography
+  - immigration
+  - blog
 date: 2025-03-30
 layout: 'post.njk'
 ---

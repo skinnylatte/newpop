@@ -1,14 +1,10 @@
 ---
 layout: post.njk
-tags: 
+tags:
   - blog
-  - poem
   - poetry
-  - qlrs
   - queer
-  - lifeandlove
-  - queer-life
-  - lgbtq
+  - life-and-love
 date: 2003-01-26
 title: An Exercise of Faith
 ---

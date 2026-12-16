@@ -2,7 +2,6 @@
 layout: post.njk
 tags:
   - blog
-  - defunct
   - social-media
 date: 2011-09-06T16:44:41Z
 title: Is This Defunct?

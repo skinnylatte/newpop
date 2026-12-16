@@ -2,10 +2,9 @@
 title: "Making the Yamaha P-125 digital piano sound better"
 date: 2023-07-29T14:00:07-07:00
 description: Playing around with piano vsts.
-tags: 
+tags:
   - music
-  - piano
-  - software
+  - technology
   - blog
 layout: post.njk
 

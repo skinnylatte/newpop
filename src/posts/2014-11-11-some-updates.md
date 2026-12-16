@@ -3,10 +3,9 @@ layout: post.njk
 date: 2014-11-11
 title: Some Updates
 tags:
-  - life
+  - life-and-love
   - indonesia
-  - startup
-  - restartingmyblog
+  - startups
   - blog
 ---
 

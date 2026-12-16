@@ -5,15 +5,13 @@ description: I turn 35 tonight. When I was a younger queer kid I used to wonder,
   happy I might be as a queer person in a place and time that was not friendly
   to any of that. So, what is it like?
 tags:
-  - life
-  - lgbtq
+  - life-and-love
+  - queer
   - singapore
   - california
   - pets
   - blog
-  - letter
-  - letter-to-myself
-  - queer-life
+  - immigration
 layout: post.njk
 ---
 In my younger years, meaning when I was a tween, I became acutely aware that my life would be different. I dated boys because I was supposed to, but whenever they said they loved me or that they wanted to marry me, I just shuddered. I don't like it when men sweat, I told them. 

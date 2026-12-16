@@ -1,13 +1,11 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - travel
   - india
   - blog
-  - gravesdisease
-  - illness
-  - thyroid
+  - health
 date: 2012-06-22T01:39:36Z
 title: The Places We'll Go
 ---

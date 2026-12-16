@@ -1,12 +1,10 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - singapore
-  - grandparents
-  - history
+  - family
   - blog
-  - poem
   - poetry
   - bestof
 date: 2013-07-31T22:01:04Z

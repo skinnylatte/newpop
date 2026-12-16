@@ -4,12 +4,11 @@ title: Split Language Disorders
 date: 2015-08-03
 tags:
   - bestof
-  - life
+  - life-and-love
   - singapore
   - indonesia
-  - languages
-  - chinese
-  - teochew
+  - language
+  - chinese-identity
   - blog
 ---
 

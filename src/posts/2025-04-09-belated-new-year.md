@@ -1,12 +1,9 @@
 ---
 title: Belated New Year
-tags: 
+tags:
   - bestof
-  - lunarnewyear 
-  - aapi
-  - chinese
-  - newyear
-  - home
+  - chinese-identity
+  - blog
 date: 2025-04-09
 layout: 'post.njk'
 ---

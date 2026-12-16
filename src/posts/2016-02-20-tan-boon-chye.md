@@ -1,9 +1,7 @@
 ---
-tags: 
-  - facebook
+tags:
   - singapore
-  - history
-  - life
+  - life-and-love
   - bestof
   - blog
 date: 2016-02-20T18:15:53Z

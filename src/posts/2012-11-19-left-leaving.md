@@ -2,9 +2,8 @@
 layout: post.njk
 tags:
   - bestof
-  - lifeandlove
+  - life-and-love
   - blog
-  - breakups
   - malaysia
 date: 2012-11-19T04:18:58Z
 title: Left & Leaving

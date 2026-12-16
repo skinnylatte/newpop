@@ -3,12 +3,9 @@ layout: post.njk
 date: 2014-01-12T13:26:57Z
 title: Back in the SL
 tags:
-    - travel
-    - srilanka
-    - intransit
-    - life
-    - love
-    - blog
+  - travel
+  - life-and-love
+  - blog
 ---
 
 I have become one of those people.

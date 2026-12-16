@@ -3,15 +3,11 @@ layout: post.njk
 date: 2014-02-26T02:42:20Z
 title: Mahabandoola
 tags:
-    - travel
-    - myanmar
-    - burma
-    - cities
-    - yangon
-    - chineseness
-    - blog
-    - observations
-    - bestof
+  - travel
+  - myanmar
+  - chinese-identity
+  - blog
+  - bestof
 ---
 At the hotel I had the receptionist scribble the name of my lunch spot in Burmese. Lunch that day was to be outside my sphere of Yangon familiarity: I had never been there, but I had been told by some locals that I must have a typical Burmese lunch at Aung Thu Kha.
 

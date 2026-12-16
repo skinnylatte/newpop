@@ -1,12 +1,10 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - singapore
-  - lgbtq
+  - queer
   - blog
-  - personal
-  - queer-life
 date: 2013-08-21T15:41:25Z
 title: Love, Singapore
 ---

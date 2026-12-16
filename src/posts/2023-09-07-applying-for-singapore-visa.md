@@ -3,13 +3,13 @@ title: "Applying for Singapore Visa for your Friend"
 date: 2023-09-07
 draft: false 
 description: A guide to applying for and receiving a Singapore visa for a person you know who may need one.
-tags: 
-  - life
+tags:
+  - life-and-love
   - travel
   - singapore
   - blog
-  - tutorial
-  - visas
+  - tutorials
+  - immigration
 layout: post.njk
 
 ---

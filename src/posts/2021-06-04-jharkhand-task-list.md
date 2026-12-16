@@ -9,8 +9,6 @@ tags:
   - india
   - gyanada
   - work
-  - funny
-  - humor
   - travel
   - blog
 layout: post.njk

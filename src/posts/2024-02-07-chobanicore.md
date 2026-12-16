@@ -1,7 +1,6 @@
 ---
 title: Chobanicore
-tags: 
-  - til
+tags:
   - blog
 date: 2024-02-07
 layout: 'post.njk'

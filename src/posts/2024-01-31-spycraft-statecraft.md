@@ -1,7 +1,9 @@
 ---
 title: Spycraft and statecraft
-tags: 
-  - til
+tags:
+  - politics
+  - autism
+  - health
   - blog
 date: 2024-01-31
 layout: post.njk

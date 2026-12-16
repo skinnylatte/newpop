@@ -4,10 +4,8 @@ title: Lying on a Sack of Rice
 description: "One of those days."
 date: '2015-08-13T11:37:26.393Z'
 tags:
-  - startup
-  - life
-  - business
-  - hustle
+  - startups
+  - life-and-love
   - travel
   - wobe
   - blog

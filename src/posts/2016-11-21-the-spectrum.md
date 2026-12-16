@@ -4,9 +4,10 @@ title: On The Spectrum
 description: "I found out, as an adult, that I was on the autism spectrum. That helped me make sense of the world, of why I struggled so much as a child."
 tags:
   - bestof
-  - life
+  - life-and-love
   - autism
   - blog
+  - health
 layout: post.njk
 ---
 

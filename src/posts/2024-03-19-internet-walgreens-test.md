@@ -1,12 +1,10 @@
 ---
 title: The Internet Walgreens Test
-tags: 
+tags:
   - blog
-  - america
+  - united-states
   - internet
-  - walgreenstest
-  - walgreens
-  - test
+  - immigration
 date: 2024-03-19
 layout: 'post.njk'
 ---

@@ -4,9 +4,7 @@ title: I’m Over Here
 date: '2015-08-25T16:37:09.708Z'
 tags:
   - blog
-  - lifeandlove
-  - breakups
-  - sadness
+  - life-and-love
 ---
 
 _Love and losing from somewhere else._

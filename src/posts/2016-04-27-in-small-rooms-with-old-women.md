@@ -1,12 +1,11 @@
 ---
 layout: post.njk
 tags:
-  - life
-  - love 
+  - life-and-love
   - travel
   - indonesia
-  - travel
   - bestof
+  - blog
 date: 2016-04-27T21:24:58Z
 title: In Small Rooms with Betawi Women
 

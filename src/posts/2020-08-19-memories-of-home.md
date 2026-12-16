@@ -7,10 +7,11 @@ description: I recently picked up my film camera again. I forgot how to rewind
   both of my homes.
 tags:
   - travel
-  - san francisco
+  - san-francisco
   - singapore
-  - life
+  - life-and-love
   - blog
+  - immigration
 layout: post.njk
 ---
 

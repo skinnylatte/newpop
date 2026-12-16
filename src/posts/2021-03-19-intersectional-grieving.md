@@ -6,6 +6,7 @@ tags:
   - bestof
   - racism
   - blog
+  - grief
 layout: post.njk
 ---
 I am processing a metric ton of grief this week. I am at once in pain at the violence that the Singaporean state (and many states) is [inflicting upon trans people](https://twitter.com/skinnylatte/status/1371277619803549696?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1371277619803549696%7Ctwgr%5E%7Ctwcon%5Es1_c10&ref_url=https%3A%2F%2Fpublish.twitter.com%2F%3Fquery%3Dhttps3A2F2Ftwitter.com2Fskinnylatte2Fstatus2F1371277619803549696widget%3DTweet), with the support of transphobic people of all backgrounds, including gays and lesbians who really should know better than to weaponize their own identities towards our trans siblings. I am at a loss for words on how to process the fact that a man shot and killed eight people in Georgia this week, most of them Asian women. That not one, but several, Asian and Southeast Asian elders were randomly targeted and assaulted no more than 15 minutes from where I live.

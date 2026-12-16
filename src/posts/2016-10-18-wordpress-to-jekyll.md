@@ -1,6 +1,6 @@
 ---
 tags:
-  - tech
+  - technology
   - blog
 date: 2016-10-18T18:15:53Z
 title: Wordpress to Jekyll

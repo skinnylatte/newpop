@@ -1,11 +1,9 @@
 ---
 title: My Talk at North Bay Python
-tags: 
-  - python 
-  - talks
-  - fintech
-  - monterey
-  - aquarium
+tags:
+  - california
+  - immigration
+  - blog
 date: 2025-05-27
 layout: 'post.njk'
 ---

@@ -4,12 +4,11 @@ title: The Manual of Intimacy
 description: "A post-mortem of an unfortunate affair."
 date: '2015-08-22T15:05:03.403Z'
 tags:
-  - love
+  - life-and-love
   - singapore
-  - emo
-  - lifeandlove
-  - lgbtq
+  - queer
   - polyamory
+  - blog
 ---
 
 First, meet a girl for the first time on the lawn in front of her house. Sit very closely by each other. Say hello, I'm a poet. What do you do?

@@ -1,8 +1,6 @@
 ---
 tags:
-  - life
-  - love
-  - birthday
+  - life-and-love
   - blog
 date: 2016-10-10T18:15:53Z
 title: What 31 Feels Like

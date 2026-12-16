@@ -1,11 +1,13 @@
 ---
 title: The One About Scallion Pancakes
-tags: 
+tags:
   - bestof
-  - sanfrancisco
+  - san-francisco
   - california
   - racism
   - food
+  - immigration
+  - blog
 date: 2024-05-10
 layout: 'post.njk'
 ---

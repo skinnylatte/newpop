@@ -2,11 +2,9 @@
 layout: post.njk
 tags:
   - bestof
-  - lifeandlove
+  - life-and-love
   - blog
-  - lgbtq
-  - lgbtq
-  - teenager
+  - queer
 date: 2005-04-11T05:47:06Z
 title: Excavation
 ---

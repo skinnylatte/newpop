@@ -7,12 +7,8 @@ description: I returned to Singapore for some essential travel in the midst of a
   projects. From cooking to server work and learning, I am doing it all.
 tags:
   - pandemic
-  - projects
   - self-hosted
   - technology
-  - cooking
-  - data
-  - google
   - blog
 layout: post.njk
 ---

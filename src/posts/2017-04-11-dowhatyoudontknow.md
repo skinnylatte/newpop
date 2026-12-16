@@ -1,9 +1,8 @@
 ---
 tags:
-  - love
-  - life
-  - tech
-  - startup
+  - life-and-love
+  - technology
+  - startups
   - blog
 date: 2017-04-11T18:15:53Z
 title: Do What You Don't Know

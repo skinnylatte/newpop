@@ -2,10 +2,9 @@
 title: A Year of Creative Endeavors
 date: 2024-01-05
 description: Some thoughts on a joyful year of making beautiful things.
-tags: 
+tags:
   - blog
-  - life
-  - creativity
+  - life-and-love
   - photography
 layout: post.njk
 ---

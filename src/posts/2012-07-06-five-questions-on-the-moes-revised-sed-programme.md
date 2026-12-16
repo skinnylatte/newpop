@@ -3,9 +3,7 @@ layout: post.njk
 tags:
   - singapore
   - politics
-  - lgbtq
-  - sex-ed
-  - sex-education
+  - queer
   - blog
 date: 2012-07-06T03:55:31Z
 title: Five Questions on the MOE's revised SEd programme

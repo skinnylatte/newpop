@@ -10,7 +10,7 @@ description: "Last night, I started posting snippets of the things I have done,
   grateful for the mess that my early adulthood sometimes felt like."
 tags:
   - travel
-  - life
+  - life-and-love
   - blog
 layout: post.njk
 ---

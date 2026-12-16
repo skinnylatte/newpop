@@ -1,13 +1,13 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - singapore
   - immigration
-  - xenophobia
+  - racism
   - politics
   - blog
-  - culturekitchen
+  - culture-kitchen
 date: 2013-09-19T12:28:52Z
 title: Why I'm Hosting Culture Kitchen
 ---

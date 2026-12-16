@@ -5,7 +5,7 @@ title: An Indian Decade
 tags:
   - travel
   - india
-  - life
+  - life-and-love
   - blog
 ---
 

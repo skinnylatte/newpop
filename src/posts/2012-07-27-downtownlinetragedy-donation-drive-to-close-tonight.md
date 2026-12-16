@@ -3,8 +3,6 @@ layout: post.njk
 tags:
   - singapore
   - politics
-  - donation
-  - downtownline
   - blog
 date: 2012-07-27T12:26:35Z
 title: '#downtownlinetragedy Donation Drive to Close Tonight'

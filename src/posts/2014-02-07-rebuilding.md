@@ -3,18 +3,13 @@ layout: post.njk
 date: 2014-02-07T16:40:51Z
 title: Rebuilding
 tags:
-    - travel
-    - blog
-    - gravesdisease
-    - illness
-    - india
-    - singapore
-    - health
-    - lists
-    - intransit
-    - lists
-    - lifeandlove
-    - malaysia
+  - travel
+  - blog
+  - health
+  - india
+  - singapore
+  - life-and-love
+  - malaysia
 ---
 
 1. Almost exactly two years ago I was, too, on a flight to India.<br /><br />Only then I did not know exactly how drastic a turn my life would take on when I returned.

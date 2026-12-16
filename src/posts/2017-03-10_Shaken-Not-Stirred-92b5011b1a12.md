@@ -6,7 +6,7 @@ description: >-
 date: '2017-03-10T09:05:36.895Z'
 tags:
   - blog
-  - startup
+  - startups
   - wobe
   - indonesia
 layout: post.njk

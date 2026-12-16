@@ -7,10 +7,8 @@ description: There comes a time when you might want to leave the Apple walled
   using this cli tool.
 tags:
   - self-hosted
-  - icloud
-  - photos
-  - servers
-  - tech
+  - photography
+  - technology
   - blog
 layout: post.njk
 ---

@@ -3,12 +3,11 @@ date: 2018-04-05
 title: Road, Gravel, Mud
 description: "What running a startup for a couple of years felt like. Muddy."
 tags:
-    - life
-    - startup
-    - love
-    - business
-    - wobe
-    - indonesia
+  - life-and-love
+  - startups
+  - wobe
+  - indonesia
+  - blog
 layout: post.njk
 ---
 

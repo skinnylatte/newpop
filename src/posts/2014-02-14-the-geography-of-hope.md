@@ -1,13 +1,12 @@
 ---
 layout: post.njk
 tags:
-    - india
-    - writingelsewhere
-    - singapore
-    - love
-    - lgbtq
-    - published
-    - blog
+  - india
+  - writing
+  - singapore
+  - life-and-love
+  - queer
+  - blog
 date: 2014-02-14T02:31:38Z
 title: The Geography of Hope
 

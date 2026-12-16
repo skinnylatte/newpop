@@ -1,11 +1,8 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - travel
-  - lebanon
-  - beirut
-  - middleeast
   - blog
 date: 2009-11-19T12:21:05Z
 title: The Torino Express

@@ -4,7 +4,7 @@ date: '2015-10-04T06:26:05.134Z'
 tags:
   - indonesia
   - travel
-  - life
+  - life-and-love
   - family
   - blog
 layout: post.njk

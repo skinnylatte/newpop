@@ -3,14 +3,9 @@ title: "A week in the heat"
 date: 2026-07-10
 description: "I spent most of July in Europe, where a historic heatwave made it unpleasant. However, I had a lot of work wins."
 tags:
-  - ai
-  - ai-governance
-  - ai-safety
-  - speaking
+  - artificial-intelligence
   - travel
-  - career
-  - job
-  - future-ethics
+  - work
   - blog
 layout: post.njk
 ---

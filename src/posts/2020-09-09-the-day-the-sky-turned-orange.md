@@ -3,15 +3,12 @@ title: The Day the Sky Turned Orange
 date: 2020-09-09
 description: Woke up this morning to an orange sky. It's 2 in the afternoon, and it's still orange. Here are some photos to remember the day by.
 tags:
-  - photos
-  - san francisco
+  - photography
+  - san-francisco
   - climatechange
-  - life
-  - ricohgriii
-  - orangesky
-  - orange
-  - streetphotography
+  - life-and-love
   - blog
+  - immigration
 layout: post.njk
 ---
 Today's headlines:

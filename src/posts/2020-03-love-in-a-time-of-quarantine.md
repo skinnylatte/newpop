@@ -3,16 +3,13 @@ title: "Love in a Time of Quarantine"
 date: 2020-03-17T19:09:24-07:00
 draft: false
 description: These unprecedented times. 
-tags: 
-  - life
-  - covid19
-  - coronavirus
-  - family
-  - love
-  - pets
-  - quarantinediaries
-  - blog
+tags:
+  - life-and-love
   - pandemic
+  - family
+  - pets
+  - blog
+  - immigration
 layout: post.njk
 
 ---

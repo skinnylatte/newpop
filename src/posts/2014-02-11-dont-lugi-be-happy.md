@@ -3,16 +3,11 @@ layout: post.njk
 date: 2014-02-11T18:07:40Z
 title: Don't Lugi Be Happy
 tags:
-    - life
-    - love
-    - blog
-    - startup
-    - chinese
-    - asia
-    - winning
-    - lifeandlove
-    - culture
-    - identity
+  - life-and-love
+  - blog
+  - startups
+  - chinese-identity
+  - identity
 ---
 
 In peninsular Southeast Asia there is a word of Malay origin, bastardized by Chinese pronunciation that perhaps best describes the prevalent mindset of the middle class in everything from career to politics: lugi.

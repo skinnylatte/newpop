@@ -1,7 +1,6 @@
 ---
 layout: post.njk
 tags:
-  - events
   - india
   - blog
 date: 2013-03-12T01:30:49Z

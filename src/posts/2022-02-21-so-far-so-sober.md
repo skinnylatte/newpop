@@ -5,12 +5,11 @@ description: I leave the intersection of startup hustle, disease, and alcoholism
   for a new perspective on life and everything.
 tags:
   - bestof
-  - alcohol
-  - life
-  - love
+  - life-and-love
   - adhd
   - sobriety
   - blog
+  - health
 layout: post.njk
 ---
 It feels like not very many years ago that hackathons, free beer and drunken nights out with startups were, for a brief moment in time, cool.

@@ -3,10 +3,6 @@ layout: post.njk
 tags:
   - bestof
   - india
-  - bombay
-  - mumbai
-  - terrorism
-  - cities
   - blog
 date: 2008-12-01T12:16:59Z
 title: Bombay Burning

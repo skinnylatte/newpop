@@ -1,12 +1,9 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - blog
-  - gravesdisease
-  - thyroid
-  - illness
-  - breakups
+  - health
 date: 2012-07-02T00:39:59Z
 title: Departing Thoughts
 ---

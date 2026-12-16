@@ -3,10 +3,9 @@ title: "Feeding My Soul"
 date: 2023-01-31T14:50:07-08:00
 draft: false
 description: It is not too late to know what is most important in life. 
-tags: 
-  - life
+tags:
+  - life-and-love
   - photography
-  - projects
   - music
   - blog
 layout: post.njk

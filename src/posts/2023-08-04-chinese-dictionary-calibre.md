@@ -2,12 +2,10 @@
 title: "How to add a Chinese dictionary to Calibre"
 date: 2023-08-04
 description: Note to my past self on how to add a Chinese dictionary so that I can read Chinese ebooks more easily.
-tags: 
-  - chinese
-  - languages
-  - software
-  - ebooks
-  - tutorial
+tags:
+  - language
+  - technology
+  - tutorials
   - blog
 layout: post.njk
 ---

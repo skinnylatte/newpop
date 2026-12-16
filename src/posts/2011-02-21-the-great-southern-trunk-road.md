@@ -4,7 +4,6 @@ tags:
   - india
   - travel
   - blog
-  - rickshaw
   - rickshaw-challenge
 date: 2011-02-21T01:55:03Z
 title: The Great Southern Trunk Road

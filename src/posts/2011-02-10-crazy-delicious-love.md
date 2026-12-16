@@ -3,10 +3,8 @@ layout: post.njk
 tags:
   - food
   - blog
-  - icecream
   - malaysia
-  - thelastpolka
-  - lifeandlove
+  - life-and-love
 date: 2011-02-10T01:32:15Z
 title: Crazy, Delicious Love
 ---

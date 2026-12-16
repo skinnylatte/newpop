@@ -2,7 +2,6 @@
 layout: post.njk
 tags:
   - singapore
-  - littleindia
   - politics
   - blog
 date: 2012-07-19T03:22:03Z

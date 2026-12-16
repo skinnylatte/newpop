@@ -2,9 +2,8 @@
 layout: post.njk
 tags:
   - india
-  - lifeandlove
+  - life-and-love
   - travel
-  - coorg
   - blog
 date: 2013-06-08T00:41:46Z
 title: A Weekend Getaway

@@ -2,13 +2,12 @@
 layout: post.njk
 tags:
   - bestof
-    - food
-    - family
-    - death
-    - funerals
-    - life
-    - singapore
-    - blog
+  - food
+  - family
+  - grief
+  - life-and-love
+  - singapore
+  - blog
 date: 2012-01-20T20:49:32Z
 title: I Hate Cabbage Soup
 ---

@@ -3,7 +3,6 @@ layout: post.njk
 tags:
   - india
   - travel
-  - rickshaw
   - rickshaw-challenge
   - blog
 date: 2011-02-13T03:58:29Z

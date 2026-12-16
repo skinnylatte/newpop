@@ -1,10 +1,9 @@
 ---
 layout: post.njk
-tags: 
+tags:
   - travel
   - blog
-  - philippines
-  - writingelsewhere
+  - writing
 date: 2011-04-13T22:01:52Z
 title: Private Islands for Everyone
 ---

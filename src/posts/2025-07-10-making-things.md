@@ -1,8 +1,9 @@
 ---
 title: Making Things With My Hands
-tags: 
-  - creativity
-  - coding
+tags:
+  - technology
+  - life-and-love
+  - blog
 date: 2025-07-10
 layout: 'post.njk'
 ---

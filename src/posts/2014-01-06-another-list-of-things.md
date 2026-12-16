@@ -3,14 +3,12 @@ layout: post.njk
 date: 2014-01-06T13:35:35Z
 title: Another List of Things
 tags:
-    - life
-    - newyork
-    - love
-    - america
-    - lists
-    - blog
-    - travel
-    - lgbtq
+  - life-and-love
+  - united-states
+  - blog
+  - travel
+  - queer
+  - immigration
 ---
 
 ([63 Random Things in 2012](/posts/63random))

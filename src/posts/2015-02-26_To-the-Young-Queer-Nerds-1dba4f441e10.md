@@ -3,13 +3,9 @@ layout: post.njk
 title: To the Young Queer Nerds
 date: '2015-02-26T16:59:04.465Z'
 tags:
-  - life
-  - badadvice
+  - life-and-love
   - blog
-  - lifeandlove
-  - letter
-  - letter-to-myself
-  - lgbtq 
+  - queer
 ---
 
 Dear (your name here),

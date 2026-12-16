@@ -4,14 +4,13 @@ date: 2020-01-10T14:34:07-08:00
 description: "The dream of the noughties is over. An experiment to write more, post it here, call it a blog, and call it a day."
 draft: false 
 tags:
-  - america
+  - united-states
   - immigration
-  - tech
+  - technology
   - writing
-  - love
+  - life-and-love
   - blog
   - identity
-  - yearinreview
 layout: post.njk
 
 ---

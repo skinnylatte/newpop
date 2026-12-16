@@ -3,13 +3,11 @@ title: "I Now Have an Attention Span"
 date: 2023-02-23
 draft: false
 description: Some thoughts on disability, chronic illness, autism, and learning to ask for help.
-tags: 
-  - life
+tags:
+  - life-and-love
   - adhd
-  - attention
   - health
   - blog
-  - disability
 layout: post.njk
 ---
 

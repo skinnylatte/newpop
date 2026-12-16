@@ -1,11 +1,9 @@
 ---
 layout: post.njk
 tags:
-  - life
-  - love
+  - life-and-love
   - singapore
-  - pinkdot
-  - lgbtq
+  - queer
   - blog
 date: 2014-06-27
 title: The Freedom to Love

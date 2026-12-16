@@ -5,7 +5,6 @@ title: Amar Shonar Bangla
 tags:
   - blog
   - travel
-  - bangladesh
   - india
   - bestof
 ---

@@ -5,10 +5,9 @@ description: When non-heterosexual marriages are not recognized by the State,
   hilarity and sadness ensues.
 tags:
   - bestof
-  - lgbtq
-  - lesbian
+  - queer
   - singapore
-  - marriage
+  - life-and-love
   - blog
 layout: post.njk
 aliases:

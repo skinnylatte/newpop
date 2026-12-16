@@ -3,13 +3,10 @@ title: "Tailscale"
 date: 2022-04-13T15:09:57-07:00
 draft: false
 description: How I use Tailscale instead of a commercial VPN
-tags: 
+tags:
   - technology
-  - vpn
-  - computers
-  - networks
   - blog
-  - tutorial
+  - tutorials
 layout: post.njk
 ---
 In a previous life, I had to use VPNs extensively. I was traveling all the time and often found myself needing to do online banking tasks in one country while I was in another. I also frequently visited some countries that blocked most commercial VPNs.

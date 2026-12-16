@@ -2,8 +2,7 @@
 layout: post.njk
 tags:
   - india
-  - lifeandlove
-  - delhi
+  - life-and-love
   - blog
   - travel
 date: 2012-02-01T01:48:52Z

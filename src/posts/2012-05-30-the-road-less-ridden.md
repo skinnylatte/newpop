@@ -1,10 +1,9 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - travel
-  - sweden
-  - bikes
+  - cycling
   - blog
 date: 2012-05-30T01:30:45Z
 title: The Road Less Ridden

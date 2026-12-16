@@ -1,11 +1,9 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - singapore
-  - lgbtq
-  - personal
-  - queer-life
+  - queer
   - blog
 date: 2013-09-05T18:22:10Z
 title: Over and Over

@@ -4,6 +4,8 @@ date: 2026-10-18
 description: "Between 2018 and 2026, I did not have the flexibility of career options. Now that I do, I'm excited about what's next."
 tags:
   - blog
+  - work
+  - immigration
 layout: post.njk
 ---
 

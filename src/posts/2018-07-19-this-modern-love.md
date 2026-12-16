@@ -1,14 +1,12 @@
 ---
 title: This Modern Love
 date: '2018-07-18T18:15:53Z'
-tags: 
+tags:
   - bestof
-  - love
+  - life-and-love
   - abuse
-  - marriage
   - blog
-  - lgbtq
-  - divorce
+  - queer
 description: 'Reno, domestic violence, queerness, marriage.'
 layout: post.njk
 ---

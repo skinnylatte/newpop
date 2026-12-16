@@ -3,10 +3,9 @@ date: 2017-11-26
 title: So You Want To Be A Startup Founder
 description: "Sometimes, I speak at universities that want me to 'inspire their young'."
 tags:
-    - talks
-    - events
-    - startup
-    - life
+  - startups
+  - life-and-love
+  - blog
 layout: post.njk
 ---
 

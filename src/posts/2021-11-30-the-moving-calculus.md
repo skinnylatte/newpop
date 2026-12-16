@@ -6,12 +6,9 @@ description: Why do people move and when do they move? What drives them to do
   go elsewhere.
 tags:
   - singapore
-  - sanfrancisco
+  - san-francisco
   - queer
-  - life
-  - love
-  - marriage
-  - girlfriends
+  - life-and-love
   - immigration
   - blog
 layout: post.njk

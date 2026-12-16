@@ -3,18 +3,12 @@ layout: post.njk
 date: 2011-06-26
 tags:
   - family
-  - life
-  - love
-  - death
-  - dying
+  - life-and-love
   - grief
   - food
-  - funerals
-  - publishedelsewhere
-  - chineseness
-  - food
+  - writing
+  - chinese-identity
   - blog
-  - writingelsewhere
   - bestof
 title: A Drinkable History of My Family
 ---

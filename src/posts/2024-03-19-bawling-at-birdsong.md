@@ -1,16 +1,11 @@
 ---
 title: Bawling at Birdsong
-tags: 
+tags:
   - blog
-  - homesickness
-  - southeastasia
   - queer
-  - lgbtq
-  - christianity
-  - vietnamese
-  - tet
-  - sanfrancisco
-  - tenderloin
+  - religion
+  - san-francisco
+  - immigration
 date: 2024-03-19
 layout: 'post.njk'
 ---

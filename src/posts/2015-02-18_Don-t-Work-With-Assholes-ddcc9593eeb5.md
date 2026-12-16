@@ -3,9 +3,8 @@ layout: post.njk
 title: Don't Work With Assholes
 date: '2015-02-18T10:51:58.538Z'
 tags:
-  - startup
-  - life
-  - badadvice
+  - startups
+  - life-and-love
   - wobe
   - blog
   - indonesia

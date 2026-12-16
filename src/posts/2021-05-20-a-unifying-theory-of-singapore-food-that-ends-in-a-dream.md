@@ -6,13 +6,7 @@ tags:
   - bestof
   - singapore
   - food
-  - dreams
-  - duck
-  - authenticity
-  - teochew
-  - sushi
-  - naan
-  - chai
+  - language
   - blog
 layout: post.njk
 ---

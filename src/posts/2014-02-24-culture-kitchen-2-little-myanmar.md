@@ -3,14 +3,12 @@ layout: post.njk
 date: 2014-02-24T15:58:33Z
 title: 'Culture Kitchen 2: Little Myanmar'
 tags:
-    - singapore
-    - politics
-    - immigration
-    - culturekitchen
-    - myanmar
-    - burma
-    - events
-    - blog
+  - singapore
+  - politics
+  - immigration
+  - culture-kitchen
+  - myanmar
+  - blog
 ---
 
 If you are anything like me, you've walked by Peninsula Plaza all the time and perhaps even entered it when you've needed to buy cameras and stuff. You've probably also wondered about all the wondrous things there. What is the paste they are mixing, what is this delicious-looking food and how can I have some of it, if only I knew what to order?

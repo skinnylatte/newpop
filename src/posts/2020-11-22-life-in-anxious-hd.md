@@ -5,12 +5,12 @@ description: My therapist says everyone is struggling with not being able to
   plan ahead for anything, right now. When your planning needs to involve
   multiple people, passports and locations, it looks a little bit like this.
 tags:
-  - life
+  - life-and-love
   - pandemic
-  - COVID
-  - queerness
+  - queer
   - blog
   - bestof
+  - immigration
 layout: post.njk
 ---
 Before I came to this country I led a very different life.

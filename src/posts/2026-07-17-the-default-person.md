@@ -5,8 +5,7 @@ description: "On being the default person in Singapore, life on easy mode, and t
 tags:
   - bestof
   - singapore
-  - class
-  - race
+  - racism
   - queer
   - politics
   - immigration

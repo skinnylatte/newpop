@@ -1,14 +1,9 @@
 ---
 title: Launch of Public Sector AI
-tags: 
+tags:
   - blog
-  - ai 
-  - artificialintelligence
-  - launch
-  - project
-  - publicsectorai
+  - artificial-intelligence
   - work
-  - publicsector 
 date: 2024-04-02
 layout: 'post.njk'
 ---

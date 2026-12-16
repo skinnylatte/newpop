@@ -2,10 +2,10 @@
 date: 2005-01-21T06:28:59Z
 layout: post.njk
 tags:
- - blog
- - bestof
- - lgbtq
- - lifeandlove
+  - blog
+  - bestof
+  - queer
+  - life-and-love
 title: The Eight Ages of a Woman
 ---
 

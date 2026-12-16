@@ -2,8 +2,6 @@
 layout: post.njk
 tags:
   - travel
-  - thailand
-  - bangkok
   - food
   - blog
 date: 2013-04-10T23:31:23Z

@@ -2,14 +2,10 @@
 layout: post.njk
 tags:
   - blog
-  - lifeandlove
+  - life-and-love
   - travel
-  - yearinreview
-  - death
-  - dying
   - grief
-  - grandparents
-  - grandpa
+  - family
 date: 2010-01-06T06:29:20Z
 title: Two Hundred and Nine
 ---

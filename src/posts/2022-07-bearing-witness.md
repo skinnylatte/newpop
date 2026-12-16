@@ -3,12 +3,13 @@ title: "It's Not Enough to Bear Witness"
 date: 2022-07-06T15:09:57-07:00
 draft: false
 description: Some sobering thoughts about the future of the United States, and how I hope to deal with the mess.
-tags: 
-    - abortion
-    - politics
-    - humanrights
-    - lgbtq
-    - blog
+tags:
+  - abortion
+  - politics
+  - queer
+  - blog
+  - united-states
+  - immigration
 layout: post.njk
 ---
 Two days after the Supreme Court of the United States took this country backwards, with one of the more extreme justices stating that he wished to also examine the constitutional right to same-sex marriage and contraception, I found myself having the same conversation over and over.

@@ -1,8 +1,8 @@
 ---
 layout: post.njk
 tags:
-- lifeandlove
-- blog
+  - life-and-love
+  - blog
 date: 2003-10-10
 title: X Weeks of Not Missing You
 ---

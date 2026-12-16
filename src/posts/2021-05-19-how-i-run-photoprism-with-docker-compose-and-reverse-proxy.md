@@ -4,10 +4,8 @@ date: 2021-05-19T15:24:43.029Z
 description: How my plan to self-host a Google Photos alternative is going.
 tags:
   - self-hosted
-  - google
-  - photos
-  - servers
-  - tech
+  - photography
+  - technology
   - blog
 layout: post.njk
 ---

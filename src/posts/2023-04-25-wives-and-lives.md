@@ -2,17 +2,15 @@
 title: "Wives and Lives"
 date: 2023-04-25T12:51:54-07:00
 draft: false
-tags: 
-  - lgbtq
-  - lifeandlove
-  - california 
-  - immigrant 
+tags:
+  - queer
+  - life-and-love
+  - california
+  - immigration
   - singapore
   - malaysia
   - blog
   - identity
-  - lesbian
-  - bisexual
   - bestof
 description: Some emotional thoughts on what it means to be a queer immigrant in California, now that I know what I know.
 layout: post.njk

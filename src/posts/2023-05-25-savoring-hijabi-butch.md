@@ -5,8 +5,6 @@ date: 2023-05-25
 tags:
   - blog
   - books
-  - bookreview
-  - reviews
 ---
 Finished reading: [Savor](https://micro.blog/books/9780593355206) by Fatima Ali 📚 and [Hijab Butch Blues](https://micro.blog/books/9780593448762) by Lamya H 📚
 

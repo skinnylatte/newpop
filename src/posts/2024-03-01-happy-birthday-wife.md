@@ -1,7 +1,9 @@
 ---
 title: Seven birthdays with my wife
-tags: 
+tags:
   - blog
+  - life-and-love
+  - queer
 date: 2024-03-01
 layout: 'post.njk'
 ---

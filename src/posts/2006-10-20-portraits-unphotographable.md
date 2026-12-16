@@ -1,11 +1,10 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - blog
   - travel
   - india
-  - trains
   - bestof
 date: 2006-10-20T12:19:14Z
 title: Portraits Unphotographable

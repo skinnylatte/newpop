@@ -5,12 +5,7 @@ description: Between October and February every year in the northern hemisphere,
   my brain betrays me and makes me very SAD. Here's a log of some of the things
   I've tried.
 tags:
-  - depression
-  - mentalhealth
-  - sad
-  - winter
-  - exercise
-  - running
+  - health
   - blog
 layout: post.njk
 ---

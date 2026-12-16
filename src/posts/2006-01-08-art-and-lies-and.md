@@ -1,9 +1,9 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - blog
-  - lgbtq 
+  - queer
   - bestof
 date: 2006-01-08T06:11:10Z
 title: Art and Lies, And

@@ -4,12 +4,9 @@ date: 2014-06-05T13:02:12Z
 title: Videos Games & Political Consciousness
 description: "As a politics and video games nerd, I was glad to be asked to write this article for a journal. Some quotes, and the link to the story."
 tags:
-  - videogames
   - politics
-  - writingelsewhere
+  - writing
   - blog
-  - xcom
-  - publishedelsewhere
 ---
 
 I wrote this piece some time ago about video games for [Memory Insufficient](http://rupazero.com/memory-insufficient/), a games history ezine. This is it.

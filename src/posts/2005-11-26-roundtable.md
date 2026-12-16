@@ -1,7 +1,7 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - travel
   - blog
   - bestof

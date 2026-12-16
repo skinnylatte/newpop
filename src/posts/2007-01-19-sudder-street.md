@@ -2,11 +2,8 @@
 layout: post.njk
 tags:
   - india
-  - lifeandlove
+  - life-and-love
   - travel
-  - calcutta
-  - kolkata
-  - bengal
   - bestof
   - blog
 date: 2007-01-19T06:05:20Z

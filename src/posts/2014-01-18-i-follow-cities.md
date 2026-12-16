@@ -1,13 +1,12 @@
 ---
 date: 2014-01-18T12:18:54Z
 title: I Follow Cities
-tags: 
+tags:
   - bestof
-    - life
-    - singapore
-    - nostalgia
-    - travel
-    - childhood
+  - life-and-love
+  - singapore
+  - travel
+  - blog
 description: "A little girl from a small city grew up and went to all the cities."
 ---
 

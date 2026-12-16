@@ -3,12 +3,10 @@ layout: post.njk
 date: 2013-11-19T18:37:28Z
 title: Living with Graves
 tags:
-    - life
-    - health
-    - thyroid
-    - gravesdisease
-    - intransit
-    - blog
+  - life-and-love
+  - health
+  - travel
+  - blog
 ---
 
 A year and a half ago, my friends sent me to a local emergency ward in Singapore when I moved in and out of delirium in the middle of dinner. I had been unwell for a long time, but there had been no suitable diagnosis or treatment. I lost nearly 20 kilograms, had the shakes, became insomniac, and most of all, emotionally and mentally unstable. Once diagnosed, it isn't a terribly awful disease; but the number of adjustments one has to make is astounding. Friends and loved ones too, struggle with dealing with the external impact of your disease, and will have to do so for a very long time.

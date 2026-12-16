@@ -3,11 +3,10 @@ layout: post.njk
 title: The Lonely Road
 date: '2015-08-03T05:46:48.896Z'
 tags:
-  - life
-  - startup
-  - business
-  - founder
+  - life-and-love
+  - startups
   - wobe
+  - blog
 ---
 
 If it has ever occurred to you to start something, you know how lonely that can get. If you do that chronically, you probably over-estimate your abilities, have a high threshold for pain, or you're downright insane. The truth lies somewhere in the middle.

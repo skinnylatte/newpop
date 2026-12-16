@@ -11,16 +11,12 @@ description: "For most of my life, I've dreamed of a life full of weekend
   The 2 nights I spent without a shower were worth it. The dehydrated backpacker
   food was not."
 tags:
-  - camping
-  - backpacking
+  - outdoors
   - travel
-  - wilderness
   - california
-  - bayarea
-  - norcal
-  - northerncalifornia
-  - rock
+  - san-francisco
   - blog
+  - immigration
 layout: post.njk
 ---
 {% imageFigure "/img/pointreyes-rockscramble.jpg", "Person scrambling down a rock", "Scrambling down Alamere Falls (which is now dry) on the rock face" %} 

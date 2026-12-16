@@ -3,16 +3,11 @@ title: "Goodbye, Twitter. Hello, Slow Socials."
 date: 2022-11-05T09:37:06-07:00
 draft: false
 description: What a post-Twitter world means to me. What happens if I focus on intentionality over virality? Slow socials, just like slow food. 
-tags: 
-    - life
-    - twitter
-    - mastodon
-    - fediverse
-    - activitypub
-    - decentralized
-    - internet
-    - web
-    - blog
+tags:
+  - life-and-love
+  - social-media
+  - internet
+  - blog
 layout: post.njk
 ---
 

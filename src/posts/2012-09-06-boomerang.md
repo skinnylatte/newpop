@@ -1,12 +1,11 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - singapore
   - blog
   - travel
-  - hungary
-  - culturekitchen
+  - culture-kitchen
 date: 2012-09-06T06:19:02Z
 title: Boomerang
 ---

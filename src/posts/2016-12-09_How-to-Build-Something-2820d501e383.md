@@ -4,7 +4,7 @@ description: Wobe’s founder on the basics for technical success
 date: '2016-12-09T06:56:11.389Z'
 tags:
   - blog
-  - startup
+  - startups
   - wobe
   - indonesia
 layout: post.njk 

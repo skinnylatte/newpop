@@ -2,12 +2,8 @@
 layout: post.njk
 tags:
   - blog
-  - lifeandlove
-  - grandparents
-  - grandpa 
-  - ahgong
-  - death
-  - dying
+  - life-and-love
+  - family
   - grief
 date: 2009-07-10T06:32:43Z
 title: And The Living is Easy

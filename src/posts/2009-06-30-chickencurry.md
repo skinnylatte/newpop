@@ -2,15 +2,10 @@
 layout: post.njk
 tags:
   - blog
-  - lifeandlove
-  - grandparents
-  - grandpa 
-  - ahgong
-  - death
-  - dying
+  - life-and-love
+  - family
   - grief
   - food
-  - funerals
   - bestof
 date: 2009-06-30
 title: There Is Always Chicken Curry at Funerals

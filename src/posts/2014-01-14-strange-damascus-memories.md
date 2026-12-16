@@ -2,11 +2,9 @@
 date: 2014-01-14T18:35:44Z
 title: Strange Damascus Memories
 tags:
-    - travel
-    - middleeast
-    - syria
-    - lists
-    - lgbtq
+  - travel
+  - queer
+  - blog
 description: "In 2009 I had the opportunity to see Syria, just before the civil war. I have many random memories, mostly because I was introduced to a motley crew of musicians and designers there."
 ---
 

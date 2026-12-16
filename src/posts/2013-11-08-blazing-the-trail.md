@@ -2,10 +2,8 @@
 date: 2013-11-08T12:39:31Z
 title: Blazing the Trail
 tags:
-    - links
-    - publishedelsewhere
-    - profile
-    - blog
+  - writing
+  - blog
 description: "Link to a profile about my work."
 ---
 

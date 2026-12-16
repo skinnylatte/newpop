@@ -1,10 +1,10 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - singapore
   - identity
-  - languages
+  - language
   - immigration
   - blog
 date: 2011-08-08

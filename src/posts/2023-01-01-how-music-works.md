@@ -2,11 +2,9 @@
 layout: post.njk
 title: "How Music Works"
 date: 2023-01-01
-tags: 
+tags:
   - blog
   - books
-  - bookreview
-  - reviews
   - music
 ---
 Finished reading: [How Music Works](https://micro.blog/books/9780804188944) by David Byrne 📚

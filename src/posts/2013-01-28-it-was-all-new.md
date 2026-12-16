@@ -2,10 +2,9 @@
 layout: post.njk
 tags:
   - india
-  - lifeandlove
+  - life-and-love
   - travel
-  - tattoos
-  - borneo
+  - indonesia
   - blog
 date: 2013-01-28T01:42:47Z
 title: It Was All New

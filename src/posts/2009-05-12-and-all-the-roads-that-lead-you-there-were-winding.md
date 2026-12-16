@@ -1,11 +1,8 @@
 ---
 layout: post.njk
 tags:
-  - lifeandlove
+  - life-and-love
   - travel
-  - dubai
-  - syria
-  - uae 
   - blog
   - bestof
 date: 2009-05-12T06:36:53Z

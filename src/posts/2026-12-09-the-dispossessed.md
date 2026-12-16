@@ -3,8 +3,9 @@ title: "The Dispossessed"
 date: 2026-12-09T12:00:00-08:00
 tags:
   - blog
-  - sanfrancisco
+  - san-francisco
   - publictransit
+  - immigration
 layout: post.njk
 ---
 

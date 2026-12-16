@@ -4,10 +4,9 @@ title: My Life on a Bike
 description: "I rode on a bike rideshare everyday I lived in Indonesia."
 date: '2015-08-05T17:51:44.586Z'
 tags:
-  - life
+  - life-and-love
   - indonesia
   - travel
-  - gojek
   - blog
   - wobe
 ---

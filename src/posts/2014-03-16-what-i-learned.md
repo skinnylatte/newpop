@@ -2,16 +2,11 @@
 layout: post.njk
 date: 2014-03-16T03:18:05Z
 title: What I Learned
-tags: 
-    - life
-    - love
-    - health
-    - lists
-    - blog
-    - singapore
-    - lifeandlove
-    - thyroid
-    - illness
+tags:
+  - life-and-love
+  - health
+  - blog
+  - singapore
 
 ---
 

@@ -3,7 +3,7 @@ layout: post.njk
 tags:
   - food
   - travel
-  - blog 
+  - blog
   - indonesia
   - bestof
 date: 2008-09-14

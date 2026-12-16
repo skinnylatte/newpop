@@ -4,10 +4,9 @@ date: 2006-03-15T06:06:56Z
 tags:
   - blog
   - feminism
-  - writingelsewhere
+  - writing
   - bestof
-  - lgbtq
-  - gender
+  - queer
 title: Why I Am Still A Feminist
 ---
 

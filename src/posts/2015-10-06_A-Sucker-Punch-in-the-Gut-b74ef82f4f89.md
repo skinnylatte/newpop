@@ -3,9 +3,9 @@ title: A Sucker Punch in the Gut
 description: I don’t follow my gut as much as let my gut punch out a path.
 date: '2015-10-06T02:42:15.150Z'
 tags:
-  - life
-  - jobs
-  - startup
+  - life-and-love
+  - work
+  - startups
   - blog
 layout: post.njk
 ---

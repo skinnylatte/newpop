@@ -2,15 +2,10 @@
 layout: post.njk
 tags:
   - blog
-  - lifeandlove
-  - grandparents
-  - ahgong
-  - grandpa
+  - life-and-love
+  - family
   - bestof
-  - death
-  - dying
   - grief
-  - bestof
 date: 2009-06-24T06:35:32Z
 title: Ah Gong and I
 ---

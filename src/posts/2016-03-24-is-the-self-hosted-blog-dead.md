@@ -1,12 +1,8 @@
 ---
 date: 2016-03-24T05:45:46Z
 tags:
-  - tech
-  - medium
-  - restartingmyblog
-  - wordpress
+  - technology
   - blog
-  - dev
 title: Is the Self-Hosted Blog Dead?
 layout: post.njk
 ---

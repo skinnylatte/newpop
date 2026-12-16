@@ -1,10 +1,8 @@
 ---
 title: Cookie the Cavalier
-tags: 
-  - cookie
+tags:
   - pets
-  - dogs
-  - dog
+  - blog
 date: 2024-08-06
 layout: 'post.njk'
 ---
