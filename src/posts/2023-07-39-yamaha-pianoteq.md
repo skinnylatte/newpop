@@ -6,6 +6,7 @@ tags:
   - music
   - technology
   - blog
+  - piano
 layout: post.njk
 
 ---

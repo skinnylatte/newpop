@@ -6,6 +6,7 @@ tags:
   - travel
   - life-and-love
   - blog
+  - sri-lanka
 ---
 
 I have become one of those people.

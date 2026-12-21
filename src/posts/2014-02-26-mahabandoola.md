@@ -8,6 +8,7 @@ tags:
   - chinese-identity
   - blog
   - bestof
+  - yangon
 ---
 At the hotel I had the receptionist scribble the name of my lunch spot in Burmese. Lunch that day was to be outside my sphere of Yangon familiarity: I had never been there, but I had been told by some locals that I must have a typical Burmese lunch at Aung Thu Kha.
 

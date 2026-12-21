@@ -10,6 +10,7 @@ tags:
   - singapore
   - life-and-love
   - malaysia
+  - graves-disease
 ---
 
 1. Almost exactly two years ago I was, too, on a flight to India.<br /><br />Only then I did not know exactly how drastic a turn my life would take on when I returned.

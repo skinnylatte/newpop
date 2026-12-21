@@ -4,6 +4,8 @@ tags:
   - life-and-love
   - travel
   - blog
+  - finland
+  - helsinki
 date: 2012-03-20T02:35:05Z
 title: Four Hours Light
 ---

@@ -4,6 +4,9 @@ tags:
   - life-and-love
   - blog
   - health
+  - graves-disease
+  - thyroid
+  - breakups
 date: 2012-07-02T00:39:59Z
 title: Departing Thoughts
 ---

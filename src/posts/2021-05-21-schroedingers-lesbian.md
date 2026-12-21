@@ -9,6 +9,8 @@ tags:
   - singapore
   - life-and-love
   - blog
+  - lesbian
+  - marriage
 layout: post.njk
 aliases:
   - /posts/schroedinger-s-lesbian/

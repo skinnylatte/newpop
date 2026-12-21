@@ -11,6 +11,7 @@ tags:
   - life-and-love
   - immigration
   - blog
+  - marriage
 layout: post.njk
 ---
 Some time ago I read a tweet by a queer Singaporean asking why any queer Singaporean would move to San Francisco, citing the following shortcomings (not verbatim):

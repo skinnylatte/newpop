@@ -9,6 +9,7 @@ tags:
   - travel
   - queer
   - immigration
+  - new-york
 ---
 
 ([63 Random Things in 2012](/posts/63random))

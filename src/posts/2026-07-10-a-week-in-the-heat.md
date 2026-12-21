@@ -7,6 +7,10 @@ tags:
   - travel
   - work
   - blog
+  - ai-governance
+  - ai-safety
+  - speaking
+  - future-ethics
 layout: post.njk
 ---
 

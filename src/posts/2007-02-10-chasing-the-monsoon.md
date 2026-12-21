@@ -5,6 +5,7 @@ tags:
   - india
   - blog
   - bestof
+  - kolkata
 date: 2007-02-10T05:55:38Z
 title: Chasing the Monsoon
 ---

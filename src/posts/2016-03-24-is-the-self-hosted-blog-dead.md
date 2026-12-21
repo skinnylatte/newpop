@@ -3,6 +3,7 @@ date: 2016-03-24T05:45:46Z
 tags:
   - technology
   - blog
+  - wordpress
 title: Is the Self-Hosted Blog Dead?
 layout: post.njk
 ---

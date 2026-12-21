@@ -27,7 +27,7 @@
       <div class="pagination-container">
         <div class="pagination-prev">
           {% if previousPost %}
-            <a href="{{ previousPost.url }}" class="pagination-link prev-link" rel="prev">
+            <a href="{{ previousPost.url }}" class="pagination-link" rel="prev">
               <span class="pagination-label">← Previous post</span>
               <span class="pagination-title">{{ previousPost.data.title | truncate(60) }}</span>
             </a>

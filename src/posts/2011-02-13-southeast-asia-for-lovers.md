@@ -4,6 +4,7 @@ tags:
   - travel
   - writing
   - blog
+  - nikoi
 date: 2011-02-13T01:27:49Z
 title: Southeast Asia for Lovers
 ---

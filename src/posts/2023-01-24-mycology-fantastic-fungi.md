@@ -4,6 +4,7 @@ date: 2023-01-24
 tags:
   - books
   - blog
+  - book-reviews
 layout: post.njk
 ---
 Finished reading: [Fantastic Fungi](https://micro.blog/books/9781683837046) by Paul Stamets 📚

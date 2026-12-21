@@ -7,6 +7,8 @@ tags:
   - technology
   - tutorials
   - blog
+  - chinese-language
+  - ebooks
 layout: post.njk
 ---
 

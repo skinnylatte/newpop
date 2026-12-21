@@ -6,28 +6,42 @@ pagination:
 permalink: "/tags/{{ tagPage.tag }}/{% if tagPage.pageNumber > 0 %}{{ tagPage.pageNumber + 1 }}/{% endif %}index.html"
 layout: layout.njk
 eleventyComputed:
-  title: "{{ tagPage.tag }}"
+  title: "{{ tagPage.tag | tagLabel }}"
 eleventyExcludeFromCollections: true
 pagefindExclude: true
 ---
 
-<article class="archives">
-    <h1>{{ tagPage.tag }}</h1>
+<div class="archives">
+    <h1>{{ tagPage.tag | tagLabel }}</h1>
     <p class="tag-meta">
         <a href="/tags/" class="tag-back-link">← All tags</a>
         <span>{{ tagPage.totalPosts }} post{% if tagPage.totalPosts != 1 %}s{% endif %}</span>
     </p>
 
+</div>
+
+{% if tagPage.totalPosts < 10 %}
+<ul>
+    {% for post in tagPage.posts %}
+        {% set postCardShowFullPost = true %}
+        {% include "_post_list_item.njk" %}
+    {% endfor %}
+</ul>
+{% else %}
+<div class="archives">
     <ul class="archive-posts-list">
     {% for post in tagPage.posts %}
         {% set pd = post.data.date if post.data.date else post.date %}
         <li class="archive-post-item">
             <a href="{{ post.url }}">{{ post.data.title | default("Untitled") }}</a>
-            <time class="archive-post-date" datetime="{{ pd }}">{{ pd | shortDate }}</time>
+            <time class="archive-post-date" datetime="{{ pd | isoCalendarDate(post.inputPath) }}">{{ pd | shortDate(post.inputPath) }}</time>
         </li>
     {% endfor %}
     </ul>
+</div>
+{% endif %}
 
+<div class="archives">
     {% if tagPage.totalPages > 1 %}
     {% set paginationUseExplicitLinks = true %}
     {% set paginationPreviousHref = "" %}
@@ -47,4 +61,4 @@ pagefindExclude: true
     {% set paginationAriaLabel = "Tag pagination for " ~ tagPage.tag %}
     {% include "_pagepagination.html" %}
     {% endif %}
-</article>
+</div>

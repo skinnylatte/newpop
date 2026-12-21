@@ -5,6 +5,7 @@ date: '2015-08-25T16:37:09.708Z'
 tags:
   - blog
   - life-and-love
+  - breakups
 ---
 
 _Love and losing from somewhere else._

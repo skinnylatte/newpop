@@ -15,11 +15,11 @@ bannerPosition: center top
 
   {% if latestPost %}
   {% set latestDate = latestPost.data.date if latestPost.data.date else latestPost.date %}
-  <article class="home-hero">
+  <article>
     <h2 class="home-hero-title">
       <a href="{{ latestPost.url }}">{{ latestPost.data.title }}</a>
     </h2>
-    <p class="home-hero-meta"><time datetime="{{ latestDate }}">{{ latestDate | postDate }}</time></p>
+    <p class="home-hero-meta"><time datetime="{{ latestDate | isoCalendarDate(latestPost.inputPath) }}">{{ latestDate | postDate(latestPost.inputPath) }}</time></p>
     <div class="home-hero-content">{{ latestPost.templateContent | safe }}</div>
 
     {% set prevPost = collections.blog | getPreviousCollectionItem(latestPost) %}
@@ -27,7 +27,7 @@ bannerPosition: center top
     <nav class="post-pagination" aria-label="Post navigation">
       <div class="pagination-container">
         <div class="pagination-prev">
-          <a href="{{ prevPost.url }}" class="pagination-link prev-link" rel="prev">
+          <a href="{{ prevPost.url }}" class="pagination-link" rel="prev">
             <span class="pagination-label">← Previous post</span>
             <span class="pagination-title">{{ prevPost.data.title | truncate(60) }}</span>
           </a>
@@ -46,7 +46,7 @@ bannerPosition: center top
 
     {% if nowPost %}
     {% set nowLine = nowPost.templateContent | firstParagraph %}
-    <section class="home-rail-block home-currently">
+    <section class="home-rail-block">
       <h2 class="home-rail-heading">Lately</h2>
       {% if nowLine %}<p class="home-currently-text">{{ nowLine | truncate(160, true, "…") }}</p>{% endif %}
       <a class="home-rail-more" href="{{ nowPost.url }}">More →</a>
@@ -62,7 +62,7 @@ bannerPosition: center top
           {% set pd = post.data.date if post.data.date else post.date %}
           <li>
             <a href="{{ post.url }}">{{ post.data.title }}</a>
-            <time datetime="{{ pd }}">{{ pd | postDate }}</time>
+            <time datetime="{{ pd | isoCalendarDate(post.inputPath) }}">{{ pd | postDate(post.inputPath) }}</time>
           </li>
           {% endif %}
         {% endif %}

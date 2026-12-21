@@ -1,12 +1,12 @@
-const dayjs = require("dayjs");
+const { calendarDate } = require("./config/eleventy/helpers");
 
-// This is a little bit over engineered, but I _may_ want to filter by more than just year later down the line…
-function getByDate(collection, dateFormat, globs) {
+function getByDate(collection, globs) {
   let postsByDate = {};
   let posts = collection.getFilteredByGlob(globs);
   posts.forEach(function (post) {
     // Get the year from the date
-    let d = dayjs(post.data.date).format(dateFormat);
+    let d = calendarDate(post.data.date || post.date, post.inputPath)?.slice(0, 4);
+    if (!d) return;
     // Create a new array key with the year
     if (!postsByDate[d]) {
       postsByDate[d] = new Array();
@@ -19,9 +19,9 @@ function getByDate(collection, dateFormat, globs) {
 
 // Create the new collection
 exports.postsByYear = (collection) => {
-  return getByDate(collection, "YYYY", ["./src/posts/*.md", "./src/photos/*.md", "./src/bikes/*.md"]);
+  return getByDate(collection, ["./src/posts/*.md", "./src/photos/*.md", "./src/bikes/*.md"]);
 };
 
 exports.blogPostsByYear = (collection) => {
-  return getByDate(collection, "YYYY", ["./src/posts/*.md"]);
+  return getByDate(collection, ["./src/posts/*.md"]);
 };

@@ -8,6 +8,7 @@ tags:
   - food
   - language
   - blog
+  - teochew
 layout: post.njk
 ---
 1. 'Singapore food' is a difficult term. It's hard to put national wrappers around a smorgasbord of different culinary influences. This is why we keep getting into fights about appropriating others' food. Singapore food is Cantonese, Hakka, Hokkien, Hokchiu, Teochew, Malay, Javanese, Sumatran, Tamil, Kerala, Mamak, Punjabi, Bengali, Kristang, Peranakan, Chetty, and many more.

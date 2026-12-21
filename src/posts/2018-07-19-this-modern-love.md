@@ -7,6 +7,7 @@ tags:
   - abuse
   - blog
   - queer
+  - marriage
 description: 'Reno, domestic violence, queerness, marriage.'
 layout: post.njk
 ---

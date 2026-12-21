@@ -7,6 +7,7 @@ tags:
   - photography
   - technology
   - blog
+  - photoprism
 layout: post.njk
 ---
 

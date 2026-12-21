@@ -10,6 +10,7 @@ description: "Once I could, I traveled fanatically and obsessively. I traveled
 tags:
   - blog
   - travel
+  - cambodia
 layout: post.njk
 ---
 It was the summer of 2004.

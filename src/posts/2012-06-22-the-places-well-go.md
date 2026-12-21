@@ -6,6 +6,8 @@ tags:
   - india
   - blog
   - health
+  - graves-disease
+  - thyroid
 date: 2012-06-22T01:39:36Z
 title: The Places We'll Go
 ---

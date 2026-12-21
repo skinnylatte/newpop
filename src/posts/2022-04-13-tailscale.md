@@ -7,6 +7,7 @@ tags:
   - technology
   - blog
   - tutorials
+  - vpn
 layout: post.njk
 ---
 In a previous life, I had to use VPNs extensively. I was traveling all the time and often found myself needing to do online banking tasks in one country while I was in another. I also frequently visited some countries that blocked most commercial VPNs.

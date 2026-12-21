@@ -5,6 +5,7 @@ tags:
   - singapore
   - queer
   - blog
+  - pink-dot
 date: 2014-06-27
 title: The Freedom to Love
 

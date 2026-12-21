@@ -6,6 +6,10 @@ tags:
   - religion
   - san-francisco
   - immigration
+  - christianity
+  - vietnamese
+  - tet
+  - tenderloin
 date: 2024-03-19
 layout: 'post.njk'
 ---

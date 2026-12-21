@@ -6,6 +6,7 @@ tags:
   - blog
   - life-and-love
   - photography
+  - creativity
 layout: post.njk
 ---
 

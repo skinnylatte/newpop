@@ -4,6 +4,10 @@ tags:
   - california
   - immigration
   - blog
+  - python
+  - speaking
+  - fintech
+  - monterey
 date: 2025-05-27
 layout: 'post.njk'
 ---

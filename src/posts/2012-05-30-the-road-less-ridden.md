@@ -5,6 +5,7 @@ tags:
   - travel
   - cycling
   - blog
+  - sweden
 date: 2012-05-30T01:30:45Z
 title: The Road Less Ridden
 ---

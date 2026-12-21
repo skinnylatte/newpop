@@ -6,6 +6,7 @@ tags:
   - startups
   - life-and-love
   - blog
+  - speaking
 layout: post.njk
 ---
 

@@ -5,6 +5,7 @@ date: 2023-01-02
 tags:
   - blog
   - books
+  - book-reviews
 ---
 Finished reading: [Moyasimon](https://micro.blog/books/9780345514721) by Masayuki Ishikawa 📚
 

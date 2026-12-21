@@ -4,6 +4,8 @@ tags:
   - bestof
   - india
   - blog
+  - mumbai
+  - terrorism
 date: 2008-12-01T12:16:59Z
 title: Bombay Burning
 ---

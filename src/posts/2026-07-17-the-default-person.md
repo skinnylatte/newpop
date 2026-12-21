@@ -10,6 +10,8 @@ tags:
   - politics
   - immigration
   - blog
+  - class
+  - race
 layout: post.njk
 permalink: false
 eleventyExcludeFromCollections: true

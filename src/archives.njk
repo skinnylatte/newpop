@@ -18,7 +18,7 @@ bannerPosition: center center
             {% set pd = post.data.date if post.data.date else post.date %}
             <li class="archive-bestof-item">
                 <a href="{{ post.url }}" class="archive-bestof-link">{{ post.data.title }}</a>
-                <time class="archive-bestof-date" datetime="{{ pd }}">{{ pd | shortDate }}</time>
+                <time class="archive-bestof-date" datetime="{{ pd | isoCalendarDate(post.inputPath) }}">{{ pd | shortDate(post.inputPath) }}</time>
             </li>
         {% endfor %}
         </ul>

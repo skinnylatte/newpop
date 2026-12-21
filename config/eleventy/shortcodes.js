@@ -4,7 +4,7 @@ function registerShortcodes(eleventyConfig, { escapeHtml }) {
     const safeTitle = escapeHtml(String(title || "YouTube video").trim());
     const buttonLabel = `Play video: ${safeTitle}`;
     return `<button class="youtube-lite" type="button" data-videoid="${safeVideoId}" aria-label="${buttonLabel}">
-      <img src="https://i.ytimg.com/vi/${safeVideoId}/hqdefault.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="https://i.ytimg.com/vi/${safeVideoId}/hqdefault.jpg" alt="" aria-hidden="true" loading="lazy" eleventy:ignore>
     </button>`;
   });
 

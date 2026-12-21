@@ -4,6 +4,7 @@ tags:
   - technology
   - life-and-love
   - blog
+  - creativity
 date: 2025-07-10
 layout: 'post.njk'
 ---
