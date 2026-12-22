@@ -7,6 +7,8 @@ tags:
   - singapore
   - blog
   - queer
+  - christianity
+  - evangelical
 date: 2014-07-21T23:51:34Z
 title: Singapore's So-Called Moral Majority
 ---

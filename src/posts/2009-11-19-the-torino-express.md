@@ -4,6 +4,9 @@ tags:
   - life-and-love
   - travel
   - blog
+  - lebanon
+  - beirut
+  - middle-east
 date: 2009-11-19T12:21:05Z
 title: The Torino Express
 ---

@@ -8,6 +8,8 @@ tags:
   - social-media
   - internet
   - blog
+  - mastodon
+  - fediverse
 layout: post.njk
 ---
 

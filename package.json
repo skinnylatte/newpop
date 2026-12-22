@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "clean": "rm -rf _site",
-    "test": "npm run lint && npm run build",
+    "test": "npm run lint && node --test tests/*.test.js && npm run build",
     "lint": "npm run lint:frontmatter && npm run lint:design-system",
     "lint:frontmatter": "node scripts/check-frontmatter.js",
     "lint:design-system": "node scripts/check-design-system.js",

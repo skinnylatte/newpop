@@ -12,6 +12,8 @@ tags:
   - blog
   - identity
   - bestof
+  - lesbian
+  - bisexual
 description: Some emotional thoughts on what it means to be a queer immigrant in California, now that I know what I know.
 layout: post.njk
 ---

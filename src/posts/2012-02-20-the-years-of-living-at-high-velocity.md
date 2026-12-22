@@ -4,6 +4,8 @@ tags:
   - life-and-love
   - health
   - blog
+  - thyroid
+  - graves-disease
 date: 2012-02-20T16:23:44Z
 title: The Years of Living at High Velocity
 ---

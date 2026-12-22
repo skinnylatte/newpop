@@ -4,6 +4,7 @@ tags:
   - india
   - travel
   - blog
+  - kolkata
 date: 2016-05-31T20:51:24Z
 title: Kolkata Kalling
 description: "In 2004 I came to Kolkata for the first time. To say it made an impression would be an understatement. From time to time, I still return to it." 

@@ -5,6 +5,7 @@ tags:
   - life-and-love
   - travel
   - blog
+  - coorg
 date: 2013-06-08T00:41:46Z
 title: A Weekend Getaway
 ---

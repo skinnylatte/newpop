@@ -6,6 +6,8 @@ tags:
   - travel
   - bestof
   - blog
+  - kolkata
+  - bengal
 date: 2007-01-19T06:05:20Z
 title: Sudder Street
 ---

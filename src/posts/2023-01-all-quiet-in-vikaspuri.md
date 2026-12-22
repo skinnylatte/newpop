@@ -5,6 +5,7 @@ date: 2023-01-24
 tags:
   - blog
   - books
+  - book-reviews
 ---
 Finished reading: [All Quiet in Vikaspuri](https://micro.blog/books/9789351775744) by Sarnath Banerjee 📚
 

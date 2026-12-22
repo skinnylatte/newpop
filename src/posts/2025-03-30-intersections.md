@@ -6,6 +6,9 @@ tags:
   - photography
   - immigration
   - blog
+  - monterey
+  - central-coast
+  - running
 date: 2025-03-30
 layout: 'post.njk'
 ---

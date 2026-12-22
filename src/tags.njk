@@ -11,24 +11,65 @@ bannerPosition: center center
 
 <div class="tags-page">
     <h1>Tags</h1>
+    <p>Explore writing, photos and more by subject.</p>
+    <label class="tag-search-label" for="tag-search">Find a tag</label>
+    <input class="tag-search" id="tag-search" type="search" placeholder="Search tags" autocomplete="off" aria-describedby="tag-search-status">
+    <p id="tag-search-status" class="tag-search-status" aria-live="polite"></p>
 
-    <section class="tags-section">
+    <section class="tags-section" data-tag-section>
         <h2>Popular</h2>
         <div class="tags-popular-list">
         {% for tagData in collections.tagsByCount %}
             {% if loop.index <= 20 %}
-            <a href="/tags/{{ tagData.tag }}/" class="tag-item tag-item--large">{{ tagData.tag }}</a>
+            <a href="/tags/{{ tagData.tag }}/" class="tag-item tag-item--large" data-tag-search="{{ tagData.search | escape }}">{{ tagData.label }} <span class="tag-count">{{ tagData.count }}</span></a>
             {% endif %}
         {% endfor %}
         </div>
     </section>
 
-    <section class="tags-section">
-        <h2>All {{ collections.tagList.length }} tags</h2>
+    {% for group in collections.tagGroups %}
+    {% if group.tags.length %}
+    <section class="tags-section" data-tag-section>
+        <h2>{{ group.title }}</h2>
         <div class="tags-all-list">
-        {% for tag in collections.tagList %}
-            <a href="/tags/{{ tag }}/" class="tag-item">{{ tag }}</a>
+        {% for tagData in group.tags %}
+            <a href="/tags/{{ tagData.tag }}/" class="tag-item" data-tag-search="{{ tagData.search | escape }}">{{ tagData.label }} <span class="tag-count">{{ tagData.count }}</span></a>
+        {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+    {% endfor %}
+
+    <section class="tags-section" data-tag-section>
+        <h2>All {{ collections.tagList.length }} tags, A–Z</h2>
+        <div class="tags-all-list">
+        {% for tagData in collections.tagsByCount | sort(attribute="label", case_sensitive=false) %}
+            <a href="/tags/{{ tagData.tag }}/" class="tag-item" data-tag-search="{{ tagData.search | escape }}">{{ tagData.label }} <span class="tag-count">{{ tagData.count }}</span></a>
         {% endfor %}
         </div>
     </section>
 </div>
+<script>
+(() => {
+  const input = document.getElementById('tag-search');
+  const status = document.getElementById('tag-search-status');
+  const sections = document.querySelectorAll('[data-tag-section]');
+  const normalize = text => text.toLocaleLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim().replace(/\s+/g, ' ');
+  input.addEventListener('input', () => {
+    const query = normalize(input.value);
+    const matches = new Set();
+    sections.forEach(section => {
+      let visible = 0;
+      section.querySelectorAll('[data-tag-search]').forEach(link => {
+        const text = normalize(link.dataset.tagSearch);
+        const compactMatch = /\d/.test(query) && query.length >= 3 && text.replace(/ /g, '').includes(query.replace(/ /g, ''));
+        const match = text.includes(query) || compactMatch;
+        link.hidden = !match;
+        if (match) { visible++; matches.add(link.getAttribute('href')); }
+      });
+      section.hidden = visible === 0;
+    });
+    status.textContent = query ? `${matches.size} matching ${matches.size === 1 ? 'tag' : 'tags'}.` : '';
+  });
+})();
+</script>

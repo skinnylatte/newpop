@@ -10,6 +10,7 @@ tags:
   - photography
   - technology
   - blog
+  - icloud
 layout: post.njk
 ---
 I have been on a roll of late with my data liberation project.

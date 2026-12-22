@@ -6,6 +6,7 @@ tags:
   - blog
   - travel
   - culture-kitchen
+  - hungary
 date: 2012-09-06T06:19:02Z
 title: Boomerang
 ---

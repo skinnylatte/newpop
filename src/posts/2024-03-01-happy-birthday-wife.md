@@ -4,6 +4,7 @@ tags:
   - blog
   - life-and-love
   - queer
+  - marriage
 date: 2024-03-01
 layout: 'post.njk'
 ---

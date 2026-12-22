@@ -5,6 +5,9 @@ tags:
   - travel
   - blog
   - bestof
+  - dubai
+  - syria
+  - united-arab-emirates
 date: 2009-05-12T06:36:53Z
 title: And All The Roads That Lead You There Were Winding
 ---

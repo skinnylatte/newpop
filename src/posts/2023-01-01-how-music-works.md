@@ -6,6 +6,7 @@ tags:
   - blog
   - books
   - music
+  - book-reviews
 ---
 Finished reading: [How Music Works](https://micro.blog/books/9780804188944) by David Byrne 📚
 

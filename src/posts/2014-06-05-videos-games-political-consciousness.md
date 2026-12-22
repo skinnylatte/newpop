@@ -7,6 +7,7 @@ tags:
   - politics
   - writing
   - blog
+  - video-games
 ---
 
 I wrote this piece some time ago about video games for [Memory Insufficient](http://rupazero.com/memory-insufficient/), a games history ezine. This is it.

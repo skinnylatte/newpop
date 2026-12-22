@@ -1,16 +1,21 @@
 const slugify = require("slugify");
+const { calendarDate, normalizeTag, tagLabel } = require("./helpers");
 
 function registerFilters(eleventyConfig, { DateTime, pluginRss }) {
-  eleventyConfig.addFilter("postDate", (dateObj) => {
-    return DateTime.fromJSDate(dateObj).toLocaleString(DateTime.DATE_FULL);
-  });
+  function formatCalendarDate(date, inputPath, format) {
+    const value = calendarDate(date, inputPath);
+    return value ? DateTime.fromISO(value, { zone: "utc" }).toLocaleString(format) : "";
+  }
 
-  eleventyConfig.addFilter("shortDate", (dateObj) => {
-    const dt = typeof dateObj === "string"
-      ? DateTime.fromISO(dateObj)
-      : DateTime.fromJSDate(dateObj);
-    return dt.toLocaleString(DateTime.DATE_MED);
-  });
+  eleventyConfig.addFilter("isoCalendarDate", calendarDate);
+
+  eleventyConfig.addFilter("postDate", (date, inputPath) =>
+    formatCalendarDate(date, inputPath, DateTime.DATE_FULL)
+  );
+
+  eleventyConfig.addFilter("shortDate", (date, inputPath) =>
+    formatCalendarDate(date, inputPath, DateTime.DATE_MED)
+  );
 
   eleventyConfig.addLiquidFilter("dateToRfc3339", pluginRss.dateToRfc3339);
 
@@ -26,8 +31,11 @@ function registerFilters(eleventyConfig, { DateTime, pluginRss }) {
     });
   });
 
+  eleventyConfig.addFilter("tagSlug", normalizeTag);
+  eleventyConfig.addFilter("tagLabel", tagLabel);
+
   eleventyConfig.addFilter("displayTags", (tags) => {
-    const hiddenTags = new Set(["all", "posts", "post", "archives", "lists", "blog"]);
+    const hiddenTags = new Set(["all", "posts", "post", "archives", "lists", "blog", "photos", "now"]);
     const list = Array.isArray(tags) ? tags : typeof tags === "string" ? [tags] : [];
     const seen = new Set();
 
@@ -36,12 +44,12 @@ function registerFilters(eleventyConfig, { DateTime, pluginRss }) {
         return acc;
       }
       const cleanTag = String(tag).trim();
-      const key = cleanTag.toLowerCase();
+      const key = normalizeTag(cleanTag);
       if (!cleanTag || hiddenTags.has(key) || seen.has(key)) {
         return acc;
       }
       seen.add(key);
-      acc.push(cleanTag);
+      acc.push(key);
       return acc;
     }, []);
   });

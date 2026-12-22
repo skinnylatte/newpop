@@ -4,6 +4,7 @@ tags:
   - bestof
   - chinese-identity
   - blog
+  - lunar-new-year
 date: 2025-04-09
 layout: 'post.njk'
 ---

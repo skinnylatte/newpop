@@ -6,6 +6,7 @@ tags:
   - blog
   - photography
   - books
+  - book-reviews
 ---
 Finished reading: [Daido Moriyama: How I Take Photographs](https://micro.blog/books/9781786274243) by Takeshi Nakamoto 📚
 

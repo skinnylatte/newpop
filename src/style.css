@@ -708,6 +708,7 @@ body:has(.page-banner) .site-header {
 
 
 .page-banner {
+    --banner-position: center;
     width: 100vw;
     margin-left: calc(50% - 50vw);
     height: 55vh;
@@ -892,7 +893,7 @@ body:has(.page-banner) .site-header {
 }
 
 .site-main .post-meta time {
-    font-weight: var(--weight-medium);
+    font-weight: inherit;
 }
 
 .site-main article {
@@ -1535,19 +1536,11 @@ label {
 }
 
 .date-metadata {
-    display: inline-block;
-    font-size: var(--text-xs);
-    color: var(--brand-primary);
-    margin-bottom: var(--spacing-md);
-    font-weight: var(--weight-bold);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    color: var(--color-text-tertiary);
     font-family: var(--font-mono);
-    padding: var(--spacing-xs) var(--spacing-md);
-    background: var(--color-background-muted);
-    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
-    border-left: 3px solid var(--brand-primary);
-    position: relative;
+    font-size: var(--text-xs);
+    letter-spacing: var(--tracking-wide);
+    text-transform: uppercase;
 }
 
 .post-excerpt {
@@ -1748,9 +1741,14 @@ label {
     margin: 0 0 var(--spacing-lg) 0;
     padding-bottom: var(--spacing-sm);
     border-bottom: 1px solid var(--color-divider);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.01em;
 }
+
+.tag-search-label { display: block; margin-bottom: var(--spacing-sm); font-weight: var(--weight-semibold); }
+.tag-search { width: min(100%, 32rem); padding: 0.7rem 0.9rem; border: 1px solid var(--color-text-secondary); border-radius: 0.35rem; background: var(--color-background); color: var(--color-text-primary); font: inherit; }
+.tag-search-status { min-height: 1.5em; color: var(--color-text-secondary); }
+.tag-count { margin-left: 0.45em; opacity: 0.8; font-variant-numeric: tabular-nums; }
+.tag-item[hidden], .tags-section[hidden] { display: none; }
 
 .tags-popular-list,
 .tags-all-list {

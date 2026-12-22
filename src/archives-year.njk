@@ -20,7 +20,7 @@ pagefindExclude: true
             {% set pd = post.data.date if post.data.date else post.date %}
             <li class="archive-post-item">
                 <a href="{{ post.url }}">{{ post.data.title | default("Untitled") }}</a>
-                <time class="archive-post-date" datetime="{{ pd }}">{{ pd | shortDate }}</time>
+                <time class="archive-post-date" datetime="{{ pd | isoCalendarDate(post.inputPath) }}">{{ pd | shortDate(post.inputPath) }}</time>
             </li>
             {% endfor %}
         </ul>

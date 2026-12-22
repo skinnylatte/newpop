@@ -26,8 +26,8 @@
   <{{ titleTag }}><a href="{{ post.url | url }}">{{ post.data.title | default("Untitled") }}</a></{{ titleTag }}>
   {% if dateValue %}
   <div class="post-meta">
-    <time class="date-metadata" datetime="{{ dateValue }}">
-      {{ dateValue | postDate }}
+    <time class="date-metadata" datetime="{{ dateValue | isoCalendarDate(post.inputPath) }}">
+      {{ dateValue | postDate(post.inputPath) }}
     </time>
   </div>
   {% endif %}
@@ -58,7 +58,7 @@
   {% if visibleTags.length > 0 %}
   <div class="{{ tagsClass }}">
   {% for tagItem in visibleTags %}
-    <a href="/tags/{{ tagItem | slugify }}/" class="tag-item">{{ tagItem }}<span class="visually-hidden"> (view all posts tagged {{ tagItem }})</span></a>
+    <a href="/tags/{{ tagItem | tagSlug }}/" class="tag-item">{{ tagItem | tagLabel }}<span class="visually-hidden"> (view all posts tagged {{ tagItem | tagLabel }})</span></a>
   {% endfor %}
   </div>
   {% endif %}

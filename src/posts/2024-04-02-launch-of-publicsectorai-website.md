@@ -4,6 +4,7 @@ tags:
   - blog
   - artificial-intelligence
   - work
+  - public-sector
 date: 2024-04-02
 layout: 'post.njk'
 ---

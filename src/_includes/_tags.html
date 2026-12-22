@@ -3,7 +3,7 @@
 <div class="post-tags">
 <span class="post-tags-label">Tagged</span>
 {% for tag in visibleTags %}
-<a href="/tags/{{ tag | slugify }}/" class="tag-item">{{ tag }}<span class="visually-hidden"> (view all posts tagged {{ tag }})</span></a>
+<a href="/tags/{{ tag | tagSlug }}/" class="tag-item">{{ tag | tagLabel }}<span class="visually-hidden"> (view all posts tagged {{ tag | tagLabel }})</span></a>
 {% endfor %}
 </div>
 {% endif %}

@@ -4,6 +4,7 @@ tags:
   - travel
   - blog
   - writing
+  - philippines
 date: 2011-04-13T22:01:52Z
 title: Private Islands for Everyone
 ---

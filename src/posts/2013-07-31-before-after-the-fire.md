@@ -7,6 +7,7 @@ tags:
   - blog
   - poetry
   - bestof
+  - history
 date: 2013-07-31T22:01:04Z
 title: Before & After The Fire
 ---

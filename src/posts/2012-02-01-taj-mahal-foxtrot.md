@@ -5,6 +5,7 @@ tags:
   - life-and-love
   - blog
   - travel
+  - delhi
 date: 2012-02-01T01:48:52Z
 title: Taj Mahal Foxtrot
 ---

@@ -6,6 +6,7 @@ tags:
   - immigration
   - racism
   - blog
+  - xenophobia
 date: 2013-02-18T13:32:33Z
 title: From the Fringe
 ---

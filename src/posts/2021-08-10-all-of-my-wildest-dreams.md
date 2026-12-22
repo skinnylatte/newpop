@@ -17,6 +17,8 @@ tags:
   - san-francisco
   - blog
   - immigration
+  - camping
+  - backpacking
 layout: post.njk
 ---
 {% imageFigure "/img/pointreyes-rockscramble.jpg", "Person scrambling down a rock", "Scrambling down Alamere Falls (which is now dry) on the rock face" %} 
